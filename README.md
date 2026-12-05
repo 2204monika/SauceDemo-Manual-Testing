@@ -36,4 +36,4 @@ Jira · Microsoft Excel · Google Chrome · GitHub
 Chrome (latest) on Windows 11 and Android
 
 ## Author
-**Monika Kumari** – [LinkedIn](https://linkedin.com/in/monikakumari)
+**Monika Kumari** – [LinkedIn](https://www.linkedin.com/in/monika-kumari-6798a8364/)
